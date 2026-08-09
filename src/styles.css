@@ -24,7 +24,7 @@ body {
   margin: 0;
   overflow-x: hidden;
   background:
-    radial-gradient(circle at 50% 22%, rgba(255, 255, 255, 0.045), transparent 38rem),
+    radial-gradient(circle at 50% 35%, rgba(255, 255, 255, 0.055), transparent 36rem),
     #11110f;
 }
 
@@ -42,7 +42,7 @@ button {
   display: grid;
   align-items: center;
   min-height: 100svh;
-  padding: clamp(1rem, 4vw, 3rem);
+  padding: clamp(0.75rem, 4vw, 3rem);
 }
 
 .sr-only {
@@ -59,7 +59,7 @@ button {
 
 @media (max-width: 24rem) {
   .demo-shell {
-    align-items: start;
+    align-items: center;
     padding: 0.75rem;
   }
 }

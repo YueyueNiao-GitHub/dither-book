@@ -1,10 +1,10 @@
-import { DitherBook } from './components/ui/dither-book';
+import { PhotoFlip } from './components/ui/photo-flip';
 
 export default function App() {
   return (
     <main className="demo-shell">
-      <h1 className="sr-only">Dither Book 3D 翻页组件</h1>
-      <DitherBook theme="dark" />
+      <h1 className="sr-only">Photo Flip 照片翻页组件</h1>
+      <PhotoFlip theme="dark" />
     </main>
   );
 }
